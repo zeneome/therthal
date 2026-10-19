@@ -1,0 +1,28 @@
+# Enables Streamlit to serve local static files.
+[server]
+enableStaticServing = true
+
+# Read Sans and Read Mono regular font faces.
+[[theme.fontFaces]]
+family = "Read Sans"
+url    = "app/static/ReadSans/ReadSans-Regular.woff2"
+style  = "normal"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Read Mono"
+url    = "app/static/ReadMono/ReadMono-Regular.woff2"
+style  = "normal"
+weight = 400
+
+# Theme configuration.
+[theme]
+base                     = "dark"
+baseRadius               = "none"
+primaryColor             = "#6495ED"
+backgroundColor          = "#000000"
+secondaryBackgroundColor = "#212121"
+textColor                = "#FFFFFF"
+font                     = "Read Sans"
+headingFont              = "Read Sans"
+codeFont                 = "Read Mono"
